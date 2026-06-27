@@ -1,0 +1,54 @@
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #12121c;
+  border: 1px solid #1e1e35;
+  border-left: 3px solid #2ecc71;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+}
+
+.item.jackpot {
+  border-left-color: #ffd700;
+  background: #16140a;
+  box-shadow: 0 0 12px rgba(255,215,0,0.1);
+}
+
+.reels { font-size: 1.2rem; min-width: 100px; }
+
+.detail { flex: 1; color: #666; }
+
+.won {
+  font-weight: 700;
+  color: #2ecc71;
+}
+
+.item.jackpot .won { color: #ffd700; }
+
+.jackpotBadge {
+  background: #ffd700;
+  color: #000;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+.empty {
+  color: #444;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 24px 0;
+}

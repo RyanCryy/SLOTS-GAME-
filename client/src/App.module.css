@@ -1,0 +1,83 @@
+.page {
+  min-height: 100vh;
+  padding: 0 16px 60px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #ffd700;
+  text-shadow: 0 0 16px #ffd70066;
+}
+
+.balanceBar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.balanceLabel {
+  font-size: 0.8rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.balance {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffd700;
+}
+
+.balance.broke { color: #e74c3c; }
+
+.resetBtn {
+  background: #2a2a40;
+  border: 1px solid #3a3a5a;
+  color: #aaa;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.resetBtn:hover { background: #3a3a58; color: #fff; }
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.section {}
+
+.sectionTitle {
+  font-size: 0.78rem;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+.brokeScreen {
+  text-align: center;
+  padding: 60px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  font-size: 1.4rem;
+  color: #e74c3c;
+}
